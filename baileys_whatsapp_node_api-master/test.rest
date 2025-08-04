@@ -1,0 +1,17 @@
+POST http://127.0.0.1:3000/message/text
+Content-Type: application/json
+
+{
+    "nro_whatsapp": "59173277937@s.whatsapp.net",
+    "mensaje": "Hola desde la API"
+}
+
+###
+POST http://127.0.0.1:3000/message/image
+Content-Type: application/json
+
+{
+    "nro_whatsapp": "59173277937@s.whatsapp.net",
+    "url_imagen": "https://www.tsolutionscompany.com/wp-content/uploads/2024/01/impacto-de-la-tecnologia.jpg",
+    "descripcion": "Esta *imagen* es una imagen de prueba*"
+}
