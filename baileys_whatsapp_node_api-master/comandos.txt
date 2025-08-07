@@ -1,5 +1,0 @@
-npm init --y
-npm i express
-npm i baileys
-npm i qrcode
-npm i sharp
